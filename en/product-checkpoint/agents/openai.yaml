@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Requirements and Automated Acceptance"
+  short_description: "Scope an MVP, run acceptance tests, and build test panels"
+  default_prompt: "Use $product-checkpoint to evaluate this project, run the available tests, and summarize the results and their limits."

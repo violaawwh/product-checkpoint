@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品需求与自动验收"
+  short_description: "梳理需求和 MVP，自动运行产品测试、判定结果并按需制作控制台"
+  default_prompt: "请用 $product-checkpoint 直接验收当前项目，自动执行可用测试，告诉我结果和证据边界。"
